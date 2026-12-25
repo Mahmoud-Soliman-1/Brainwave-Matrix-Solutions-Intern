@@ -1,77 +1,24 @@
-# Brainwave-Matrix-Solutions-Intern
-# 🛍️ Retail Store Analysis
+# Retail Store Analysis
 
-This project was part of my internship at **Brainwave-Matrix-Solutions**, where I worked on a dataset related to retail store performance.  
-The goal was to explore the data, clean it, and extract valuable business insights through analysis and visualization.
+A Python notebook compares store size, item availability, customer counts, and recorded sales across retail locations.
 
----
+## Question
+How do store area and product availability relate to customer counts and sales?
 
-## 📊 Dataset Overview
+## Data
+`Stores.csv` contains 896 stores and 5 fields: store ID, area, items available, daily customer count, and sales. The dataset source is not cited, and the sales unit is not specified.
 
-The dataset includes:
+## Method
+The notebook checks missing values and outliers, groups stores by area-derived size, and compares the numeric fields and their correlations.
 
-- `Store_ID`: Unique identifier for each store  
-- `Store_Area`: Physical area of the store (in square yards)  
-- `Items_Available`: Number of different items in the store  
-- `Daily_Customer_Count`: Average number of monthly customers  
-- `Store_Sales`: Sales in USD  
-- `Store_Size`: Created column that categorizes store areas into 4 size groups  
+## Results
+The saved notebook reports mean store area of 1,485.4, mean item availability of 1,782, mean daily customer count of 786.4, and mean sales of 59,351.3. Median sales are 58,605.0. Medium is the largest derived size group, with 419 of 896 stores.
 
----
+## Tools
+Python, pandas, Matplotlib, Seaborn, Jupyter Notebook.
 
-## 🧹 Step 1: Data Cleaning & Exploration
+## Files and run instructions
+- [Notebook](sales-analysis.ipynb)
+- [Dataset](Stores.csv)
 
-- Checked for missing and duplicate values  
-- Explored data distribution and feature correlations  
-- Created a new feature `Store_Size` based on `Store_Area`  
-
----
-
-## ❓ Step 2: Business Questions
-
-- Which stores have the most products?  
-- Which stores generate the highest sales?  
-- Does store size affect customer count or product availability?
-
----
-
-## 🧠 Key Insights
-
-### 🔸 Distribution & Concentration:
-- Data is normally distributed  
-- Most store areas are between **1250 - 1750 sq yards**  
-- Majority of stores are **Medium Size**  
-- Weak correlation among most features  
-
-### 🔸 Item Availability:
-- Increases with store area  
-- **Very Large** stores have the most items  
-
-### 🔸 Customer Count:
-- Remains nearly the same across all store sizes  
-- Not significantly affected by store size  
-
-### 🔸 Sales:
-- Similar across most sizes  
-- Slightly higher in **Very Large** stores (due to more items available)
-
----
-
-## 🛠️ Tools Used
-- Python  
-- Pandas  
-- Matplotlib  
-- Seaborn  
-- Jupyter Notebook  
-
----
-
-## 📈 Outcome
-
-This project helped me enhance my skills in:
-- Data Cleaning  
-- Feature Engineering  
-- Exploratory Data Analysis  
-- Business Insight Extraction
-
-
+Open the notebook in Jupyter and point its input cell to `Stores.csv`. The repository contains charts in the notebook, not a separate Power BI dashboard.
